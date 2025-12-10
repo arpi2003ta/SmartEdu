@@ -27,8 +27,8 @@ SmartEdu is a full‑stack learning platform that combines classic e‑learning 
 
 - **AI & Exam Features**  
   - AI‑assisted examiner flows for students and instructors.  
-  - College predictor and roadmap utilities.  
-  - OMR / prediction and reporting features planned or under development.
+  - roadmap utilities.  
+    
 
 - **Authentication & Security**  
   - Email/password login with JWT (HTTP‑only cookies).  
@@ -97,7 +97,7 @@ SmartEdu is a full‑stack learning platform that combines classic e‑learning 
 
 ```bash
 git clone &lt;your-repo-url&gt;
-cd SanTra-AI
+cd SmartEdu
 ```
 
 ### 2. Install Dependencies
@@ -209,7 +209,7 @@ Open the URL shown by Vite (typically `http://localhost:5173`).
 
 ## Roadmap / Planned Work
 
-- Complete and refine OMR & prediction flows.  
+- Complete and refine prediction flows.  
 - Polish WhatsApp‑style chat UI (image zoom, media previews, emojis).  
 - Google authentication and richer user profiles.  
 - Additional reporting and analytics for instructors.
